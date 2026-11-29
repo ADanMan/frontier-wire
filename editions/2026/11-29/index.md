@@ -5,8 +5,8 @@ edition: 66
 
 ## От редакции
 
-Утренний материал — о том, что именно гарантирует математический результат. Препринт о токенизации отделяет универсальную оптимальность от качества на конкретных текстах. Сохраняем условие P≠NP и границы постановки.
+Два материала дня — о границах обещаний. Утром разбираем теоретический результат о токенизации, вечером — авторское мнение об удобстве редактируемых ИИ-иллюстраций. Отделяем математическую гарантию, личный опыт и самостоятельный редакционный пример.
 
 ## Editorial
 
-The morning story asks what a mathematical result actually guarantees. A tokenisation preprint separates universal optimisation promises from performance on particular text. The P≠NP assumption and scope of the formulation remain explicit.
+Two stories examine the limits of claims. The morning covers a theoretical tokenisation result; the evening considers an author's preference for editable AI illustrations. A mathematical guarantee, personal experience and independent editorial examples remain distinct.

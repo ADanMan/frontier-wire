@@ -14,6 +14,8 @@
 
 - **[ИИ]** [Препринт уточняет пределы универсальных гарантий токенизации](editions/2026/11-29/01-tokenisation-approximation-limits.md)
 
+- **[Технологии]** [Уиллисон предлагает оценивать ИИ-иллюстрации по возможности дальнейших правок](editions/2026/11-29/02-code-driven-illustration-workflow.md)
+
 <!-- EDITION:END -->
 
 [Full archive →](editions/)

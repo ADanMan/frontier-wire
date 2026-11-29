@@ -1,0 +1,14 @@
+{
+  "status": "ready",
+  "date": "2026-11-29",
+  "slot": "evening",
+  "checked_at": "2026-11-29T16:11:44.380226+00:00",
+  "digest_sha256": "d1f30d47e0bbb3acc257f02c01b25b4cc39fcc592537ed0e0021af060afbc7ca",
+  "articles": [
+    {
+      "path": "editions/2026/11-29/02-code-driven-illustration-workflow.md",
+      "sha256": "ba79fcf3c8431f19b956f5ad2305cba1c7f23ac14126e84743a5a9ec80caa7ab",
+      "source": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations"
+    }
+  ]
+}
