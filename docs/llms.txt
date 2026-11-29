@@ -17,6 +17,7 @@ Publisher: Danila Katalshov — https://adanman.github.io
 - Repository: https://github.com/ADanMan/frontier-wire
 
 ## Latest articles
+- [Preprint sharpens limits on universal tokenisation guarantees](https://adanman.github.io/frontier-wire/e/2026-11-29/01-tokenisation-approximation-limits.html) — A conditional worst-case result does not rule out good practical tokenisers on particular datasets.
 - [NASA prepares Ohalo III chamber and tissue-model system for NG-25](https://adanman.github.io/frontier-wire/e/2026-11-28/01-ng25-research-systems.html) — Planned experiments will evaluate equipment for crop production and long-duration research in microgravity.
 - [Landsat reveals Shivelyuch caldera through a break in the clouds](https://adanman.github.io/frontier-wire/e/2026-11-28/02-shivelyuch-cloud-window.html) — NASA's November 27 feature uses a November 8 image, distinct from current activity.
 - [Generated visual helpers reduced average accuracy in a reasoning study](https://adanman.github.io/frontier-wire/e/2026-11-27/01-generated-visual-helpers.html) — The preprint compares an added image with a baseline retaining the original and reports exceptions.
@@ -36,4 +37,3 @@ Publisher: Danila Katalshov — https://adanman.github.io
 - [ChatGPT Wallet links agent purchases to user approval](https://adanman.github.io/frontier-wire/e/2026-11-14/04-wallet-purchase-approval.html) — Initial rollout is limited to eligible US Pro users, with fuller delegation described as a future plan.
 - [Today’s APOD combines two lunar frames into a stereo scene](https://adanman.github.io/frontier-wire/e/2026-11-14/05-apollo-surveyor-stereo.html) — The November 14 publication revisits the 1969 Surveyor 3 visit rather than reporting a new mission.
 - [Google Search gains Gemini 4 Hydrogen](https://adanman.github.io/frontier-wire/e/2026-11-13/01-hydrogen-search.html) — The announcement targets complex questions, while individual answers still need verification.
-- [ISS crew prepares Dragon to return research samples](https://adanman.github.io/frontier-wire/e/2026-11-13/02-dragon-return-preparations.html) — NASA describes cargo packing and suit maintenance, with spacecraft departure still ahead.

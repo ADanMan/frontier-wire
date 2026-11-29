@@ -1,0 +1,14 @@
+{
+  "status": "ready",
+  "date": "2026-11-29",
+  "slot": "morning",
+  "checked_at": "2026-11-29T16:09:36.579200+00:00",
+  "digest_sha256": "b40e86d9ed5cf30ce97d29f94d7315807adb3d2d899839f4e3c2b81b1a702bbd",
+  "articles": [
+    {
+      "path": "editions/2026/11-29/01-tokenisation-approximation-limits.md",
+      "sha256": "767ae96263fe030ea0ed11dadb88ae5ddcd436c7cb5ee7306d8ef9bf3ae75627",
+      "source": "https://arxiv.org/abs/2611.34938v1"
+    }
+  ]
+}

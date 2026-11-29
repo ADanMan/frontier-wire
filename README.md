@@ -10,11 +10,9 @@
 ## Today's edition
 
 <!-- EDITION:START — the routine rewrites this block every run -->
-**Выпуск №65 / Edition №65 — 2026-11-28** · [читать на сайте / read online](https://adanman.github.io/frontier-wire/e/2026-11-28/)
+**Выпуск №66 / Edition №66 — 2026-11-29** · [читать на сайте / read online](https://adanman.github.io/frontier-wire/e/2026-11-29/)
 
-- **[Наука]** [NASA готовит к NG-25 камеру Ohalo III и систему для моделей тканей](editions/2026/11-28/01-ng25-research-systems.md)
-
-- **[Наука]** [Landsat показал кальдеру Шивелуча в окне облачности](editions/2026/11-28/02-shivelyuch-cloud-window.md)
+- **[ИИ]** [Препринт уточняет пределы универсальных гарантий токенизации](editions/2026/11-29/01-tokenisation-approximation-limits.md)
 
 <!-- EDITION:END -->
 
