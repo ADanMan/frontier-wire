@@ -1,0 +1,14 @@
+{
+  "status": "ready",
+  "date": "2026-11-30",
+  "slot": "morning",
+  "checked_at": "2026-11-30T13:00:27.441931+00:00",
+  "digest_sha256": "b94ccfc36107e0f1915cd6b732f87d5ba55892004dbaa4ebfa40a31b9b7a15be",
+  "articles": [
+    {
+      "path": "editions/2026/11-30/01-crs25-launch-confirmed.md",
+      "sha256": "9b22b0d8a126ec60bd38b754ec74568064d6671d76f15f06b03f881543dba8c5",
+      "source": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25"
+    }
+  ]
+}

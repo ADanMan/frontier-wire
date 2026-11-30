@@ -10,11 +10,9 @@
 ## Today's edition
 
 <!-- EDITION:START — the routine rewrites this block every run -->
-**Выпуск №66 / Edition №66 — 2026-11-29** · [читать на сайте / read online](https://adanman.github.io/frontier-wire/e/2026-11-29/)
+**Выпуск №67 / Edition №67 — 2026-11-30** · [читать на сайте / read online](https://adanman.github.io/frontier-wire/e/2026-11-30/)
 
-- **[ИИ]** [Препринт уточняет пределы универсальных гарантий токенизации](editions/2026/11-29/01-tokenisation-approximation-limits.md)
-
-- **[Технологии]** [Уиллисон предлагает оценивать ИИ-иллюстрации по возможности дальнейших правок](editions/2026/11-29/02-code-driven-illustration-workflow.md)
+- **[Наука]** [NASA подтвердило запуск CRS-25, захват корабля на МКС ещё впереди](editions/2026/11-30/01-crs25-launch-confirmed.md)
 
 <!-- EDITION:END -->
 
