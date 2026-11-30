@@ -1,0 +1,14 @@
+{
+  "status": "ready",
+  "date": "2026-11-30",
+  "slot": "evening",
+  "checked_at": "2026-11-30T16:00:01.387859+00:00",
+  "digest_sha256": "189dba567c8fb810766ea3a2146ef15edd24533d9e95b73ef0a13f96de981dce",
+  "articles": [
+    {
+      "path": "editions/2026/11-30/02-barnard68-dark-cloud.md",
+      "sha256": "352e588cd19e4443e6ac3c78670a099965de8a5e3dcc42272719eae3c6bf81c0",
+      "source": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud"
+    }
+  ]
+}

@@ -5,8 +5,8 @@ edition: 67
 
 ## От редакции
 
-Утренний выпуск возвращается к грузовой миссии CRS-25 с новым подтверждённым событием. NASA сообщило о старте 29 ноября; захват, разгрузка и научные результаты остаются отдельными следующими этапами. Сохраняем хронологию и границы проверенного.
+Два материала дня — о подтверждении события и чтении изображения. Утром NASA сообщило о состоявшемся старте CRS-25; вечером APOD помогает понять тёмный силуэт Barnard 68. Сохраняем границу между новым событием, архивным наблюдением и вероятным будущим.
 
 ## Editorial
 
-The morning edition returns to CRS-25 with a newly confirmed development. NASA reports liftoff on November 29, while capture, unloading and scientific results remain separate next steps. The chronology and limits of verification stay explicit.
+Two stories examine a confirmed event and the interpretation of an image. The morning covers NASA's report of CRS-25 liftoff; the evening explains Barnard 68's dark silhouette through APOD. A new event, an archival observation and a possible future remain distinct.

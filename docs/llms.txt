@@ -18,6 +18,7 @@ Publisher: Danila Katalshov — https://adanman.github.io
 
 ## Latest articles
 - [NASA confirms CRS-25 launch with station capture still ahead](https://adanman.github.io/frontier-wire/e/2026-11-30/01-crs25-launch-confirmed.html) — The completed launch updates the earlier plan while delivery and experimental outcomes remain prospective.
+- [APOD explains Barnard 68's dark silhouette among the stars](https://adanman.github.io/frontier-wire/e/2026-11-30/02-barnard68-dark-cloud.html) — A new presentation of a known cloud distinguishes empty space from obscured starlight.
 - [Preprint sharpens limits on universal tokenisation guarantees](https://adanman.github.io/frontier-wire/e/2026-11-29/01-tokenisation-approximation-limits.html) — A conditional worst-case result does not rule out good practical tokenisers on particular datasets.
 - [Willison argues for judging AI illustrations by their editability](https://adanman.github.io/frontier-wire/e/2026-11-29/02-code-driven-illustration-workflow.html) — An opinion on code-driven graphics prompts a closer look at revision and handover.
 - [NASA prepares Ohalo III chamber and tissue-model system for NG-25](https://adanman.github.io/frontier-wire/e/2026-11-28/01-ng25-research-systems.html) — Planned experiments will evaluate equipment for crop production and long-duration research in microgravity.
@@ -36,4 +37,3 @@ Publisher: Danila Katalshov — https://adanman.github.io
 - [Roman instruments align ahead of the next starlight-control stage](https://adanman.github.io/frontier-wire/e/2026-11-14/01-roman-instrument-alignment.html) — NASA confirms a commissioning milestone, distinct from completion of all scientific preparations.
 - [XYBench asks whether an answer solves the underlying problem](https://adanman.github.io/frontier-wire/e/2026-11-14/02-xybench-underlying-goals.html) — Ai2 distinguishes literal requests from goals, with current coverage limited to English procedural questions.
 - [SimReady validates asset properties while grasping tests the whole scene](https://adanman.github.io/frontier-wire/e/2026-11-14/03-simready-task-validation.html) — NVIDIA describes a constrained pick-and-place example without establishing reliability on physical hardware.
-- [ChatGPT Wallet links agent purchases to user approval](https://adanman.github.io/frontier-wire/e/2026-11-14/04-wallet-purchase-approval.html) — Initial rollout is limited to eligible US Pro users, with fuller delegation described as a future plan.

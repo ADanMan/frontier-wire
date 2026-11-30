@@ -14,6 +14,8 @@
 
 - **[Наука]** [NASA подтвердило запуск CRS-25, захват корабля на МКС ещё впереди](editions/2026/11-30/01-crs25-launch-confirmed.md)
 
+- **[Наука]** [APOD объясняет тёмный силуэт Barnard 68 среди звёзд](editions/2026/11-30/02-barnard68-dark-cloud.md)
+
 <!-- EDITION:END -->
 
 [Full archive →](editions/)
