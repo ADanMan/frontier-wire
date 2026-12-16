@@ -14,7 +14,7 @@ Sources (each is best-effort — a blocked or dead source is skipped, never fata
     and arXiv stay in feeds.txt below the mirrors: they enrich the digest when this script
     runs on an open network, and cost nothing when they're blocked.
   - arXiv API (expanded CS + stat.ML categories) — recent papers (open-network only);
-  - recently-created high-star AI repos via the `gh` CLI (best-effort; needs a token).
+  - recently-created high-star AI repos via the public GitHub Search API (best-effort).
 
 For each feed item we keep a short text summary (real grounding for the write-up) and
 try to extract the source page's og:image URL, so a post can embed the real source image.
@@ -29,7 +29,6 @@ import datetime as _dt
 import json
 import re
 from html import unescape
-import subprocess
 import sys
 import urllib.parse
 import urllib.request
@@ -208,27 +207,15 @@ def attach_images(feeds: list[dict]) -> None:
 
 
 def fetch_trending_repos() -> list[dict]:
-    """Best-effort recent high-star AI repos via `gh`. Returns [] if unavailable."""
+    """Return recent AI repositories sorted by stars, or [] on API failure."""
     since = (_dt.date.today() - _dt.timedelta(days=30)).isoformat()
-    query = f"topic:ai created:>{since}"
+    params = urllib.parse.urlencode(
+        {"q": f"topic:ai created:>{since}", "sort": "stars", "order": "desc", "per_page": 6}
+    )
     try:
-        proc = subprocess.run(
-            [
-                "gh", "api", "-X", "GET", "search/repositories",
-                "-f", f"q={query}", "-f", "sort=stars",
-                "-f", "order=desc", "-f", "per_page=6",
-            ],
-            capture_output=True, text=True, timeout=HTTP_TIMEOUT,
-        )
-    except Exception as exc:
-        print(f"[gh] skipped: {exc}", file=sys.stderr)
-        return []
-    if proc.returncode != 0:
-        print(f"[gh] skipped: {proc.stderr.strip()[:120]}", file=sys.stderr)
-        return []
-    try:
-        items = json.loads(proc.stdout).get("items", [])
-    except json.JSONDecodeError:
+        items = json.loads(_get(f"https://api.github.com/search/repositories?{params}"))["items"]
+    except (OSError, ValueError, KeyError) as exc:
+        print(f"[github] skipped repository search: {exc}", file=sys.stderr)
         return []
     return [
         {
@@ -286,7 +273,7 @@ def render(today, papers, feeds, repos) -> str:
             if r["desc"]:
                 lines.append(f"  - {r['desc']}")
     else:
-        lines.append("_(gh fetch skipped — add repos manually.)_")
+        lines.append("_(No GitHub repositories available for this digest.)_")
 
     lines += ["", "## One thing worth a full guide later", "", "- [ ] ", ""]
     return "\n".join(lines)
